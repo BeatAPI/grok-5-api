@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatapi-grok-5"
+version = "0.1.0"
+description = "Grok 5 API preview (beta disabled) · Python client for Grok 4.5, 4.6 and 4.7 on BeatAPI."
+requires-python = ">=3.10"
+readme = "PACKAGE.md"
+license = "MIT"
+authors = [{name = "BeatAPI"}]
+
+[project.scripts]
+beatapi-grok = "beatapi_grok_5:main"
+grok-compare = "beatapi_grok_5.compare:main"
+
+[project.urls]
+"Grok 4.7" = "https://beatapi.io/grok-4-7"
+"Model catalog" = "https://beatapi.io/model"
+"Grok pricing guide" = "https://beatapi.io/blog/grok-api-pricing"
+"API docs" = "https://beatapi.io/docs"
+"Prompt Gallery" = "https://beatapi.io/prompts"
+
+[tool.setuptools]
+packages = ["beatapi_grok_5"]
+
+[tool.setuptools.package-data]
+beatapi_grok_5 = ["*.json"]
