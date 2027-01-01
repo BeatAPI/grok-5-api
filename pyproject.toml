@@ -4,23 +4,44 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "beatapi-grok-5"
-version = "0.1.0"
-description = "Grok 5 API preview (beta disabled) · Python client for Grok 4.5, 4.6 and 4.7 on BeatAPI."
+version = "0.1.1"
+description = "Grok 5 API preview & migration toolkit — offline BeatAPI cost estimator, published score compare, and opt-in Grok 4.5–4.7 Python client."
 requires-python = ">=3.10"
 readme = "PACKAGE.md"
-license = "MIT"
+license = {text = "MIT"}
 authors = [{name = "BeatAPI"}]
+keywords = [
+  "grok-5",
+  "grok-5-api",
+  "grok-4-7",
+  "beatapi",
+  "llm-cost-estimation",
+  "token-cost",
+  "llm-benchmarks",
+  "chat-completions",
+  "ai-agents",
+  "python-sdk",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 
 [project.scripts]
 beatapi-grok = "beatapi_grok_5:main"
 grok-compare = "beatapi_grok_5.compare:main"
 
 [project.urls]
-"Grok 4.7" = "https://beatapi.io/grok-4-7"
-"Model catalog" = "https://beatapi.io/model"
-"Grok pricing guide" = "https://beatapi.io/blog/grok-api-pricing"
-"API docs" = "https://beatapi.io/docs"
-"Prompt Gallery" = "https://beatapi.io/prompts"
+Homepage = "https://beatapi.io/grok-5-api"
+"Prompt Gallery" = "https://beatapi.io/grok-5-prompts"
+"Pricing Guide" = "https://beatapi.io/blog/what-is-grok-5"
+Repository = "https://github.com/BeatAPI/grok-5-api"
+Issues = "https://github.com/BeatAPI/grok-5-api/issues"
 
 [tool.setuptools]
 packages = ["beatapi_grok_5"]
